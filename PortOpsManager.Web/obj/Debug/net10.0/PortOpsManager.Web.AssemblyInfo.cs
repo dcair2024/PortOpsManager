@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PortOpsManager.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+641682141f37bb77f227e7771239fac8fc807d38")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c80ceb8ca1198db6d5d0cea7dee65e647b379849")]
 [assembly: System.Reflection.AssemblyProductAttribute("PortOpsManager.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PortOpsManager.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

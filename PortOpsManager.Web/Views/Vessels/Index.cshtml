@@ -42,10 +42,22 @@
                 <td>@vessel.IMO</td>
                 <td>@vessel.Flag</td>
                 <td>@vessel.Type</td>
-                <td>
-                    Edit | Delete
-                </td>
+       
             </tr>
+                     <td>
+
+                     <a asp-action="Details"
+       asp-route-id="@vessel.Id"
+       class="btn btn-info btn-sm">
+        Details
+    </a>
+
+            <a asp-action="Edit"
+               asp-route-id="@vessel.Id"
+               class="btn btn-warning btn-sm">
+                Edit
+            </a>
+        </td>
         }
     }
 

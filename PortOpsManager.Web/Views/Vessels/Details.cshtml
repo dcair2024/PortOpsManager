@@ -1,0 +1,48 @@
+@model PortOpsManager.Web.Models.Vessel
+
+@{
+    ViewData["Title"] = "Vessel Details";
+}
+
+<h2>Vessel Details</h2>
+
+<div class="card">
+    <div class="card-body">
+
+        <dl class="row">
+
+            <dt class="col-sm-3">Name</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+
+            <dt class="col-sm-3">IMO</dt>
+            <dd class="col-sm-9">@Model.IMO</dd>
+
+            <dt class="col-sm-3">Voyage</dt>
+            <dd class="col-sm-9">@Model.Voyage</dd>
+
+            <dt class="col-sm-3">Flag</dt>
+            <dd class="col-sm-9">@Model.Flag</dd>
+
+            <dt class="col-sm-3">Type</dt>
+            <dd class="col-sm-9">@Model.Type</dd>
+
+            <dt class="col-sm-3">Deadweight</dt>
+            <dd class="col-sm-9">@Model.Deadweight</dd>
+
+        </dl>
+
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Edit"
+       asp-route-id="@Model.Id"
+       class="btn btn-warning">
+        Edit
+    </a>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Back
+    </a>
+</div>

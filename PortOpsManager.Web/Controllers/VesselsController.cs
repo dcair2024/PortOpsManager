@@ -27,6 +27,26 @@ public class VesselsController : Controller
     return View();
 }
 
+public async Task<IActionResult> Edit(int id)
+{
+    var vessel = await _vesselService.GetByIdAsync(id);
+
+    if (vessel == null)
+        return NotFound();
+
+    return View(vessel);
+}
+
+public async Task<IActionResult> Details(int id)
+{
+    var vessel = await _vesselService.GetByIdAsync(id);
+
+    if (vessel == null)
+        return NotFound();
+
+    return View(vessel);
+}
+
 
 [HttpPost]
 [ValidateAntiForgeryToken]
@@ -36,6 +56,18 @@ public async Task<IActionResult> Create(Vessel vessel)
         return View(vessel);
 
     await _vesselService.CreateAsync(vessel);
+
+    return RedirectToAction(nameof(Index));
+}
+
+[HttpPost]
+[ValidateAntiForgeryToken]
+public async Task<IActionResult> Edit(Vessel vessel)
+{
+    if (!ModelState.IsValid)
+        return View(vessel);
+
+    await _vesselService.UpdateAsync(vessel);
 
     return RedirectToAction(nameof(Index));
 }
